@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR4c0107/v1
+canonical_location: https://kanripo.org/bkk/KR4c0107/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 徐正字詩賦
+  date: '2015-08-24 23:49:38.990429'
+  source:
+    repository: kanripo
+    path: KR4c0107
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4c0107_000.yaml, hash: 'sha256:eb1c7cf440d4c3cb5da31a47f144a95f3e1922de3060ae0cbd2e56bf1f2bbc6a'}
+  - {seq: 1, filename: KR4c0107_001.yaml, hash: 'sha256:63c744d37a30f3644bbe5886dd9ea6c03f2c06dc841fc12afe7e81f959c85ebb'}
+  - {seq: 2, filename: KR4c0107_002.yaml, hash: 'sha256:487e7708c3fa2fbe0b86cfeb736e38281a27086112fdf92baf6c646a1115183b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4c0107_000.markers.yaml, hash: 'sha256:c66274173486fb2b6655b0c1e16713473932f0c92829bb54345313c0ee9e80b8'}
+  - {seq: 1, role: markers, filename: assets/KR4c0107_001.markers.yaml, hash: 'sha256:4fde90e0472162b8ec08afb07b89e6d380776e04a2f3a96ab377ce5e2b431c83'}
+  - {seq: 2, role: markers, filename: assets/KR4c0107_002.markers.yaml, hash: 'sha256:f186a86c5f3ffd9f64e2a191ae1624fb77d33d86ebb840f37728ad7a6049699f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4c0107_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 471
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4c0107_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 2671
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4c0107_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 15659
+  label: 卷二
+  type: section
+  level: 1
+hash: sha256:0ab1d01d7aca6324184b70aba915b4f084ffe2f004895d308abc5289a5be886c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
